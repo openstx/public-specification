@@ -65,7 +65,6 @@ This specification is developed by the OpenSTX RAL working group. Thanks to ever
 | [@mjb04](https://github.com/mjb04) | |
 | [@mbaddeley](https://github.com/mbaddeley) | |
 | [@c-at-work](https://github.com/c-at-work) | |
-| [@seanmcilroy29](https://github.com/seanmcilroy29) | |
 
 ### Adding your name
 
