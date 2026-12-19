@@ -55,14 +55,27 @@ Do not include confidential or proprietary information in issues. By submitting 
 
 ## Acknowledgements
 
-This specification is developed by the OpenSTX RAL working group. Thanks to everyone who contributed to its content, including
-[@m-rzepka](https://github.com/m-rzepka),
-[@davide-vecchia](https://github.com/davide-vecchia),
-[@schuschu](https://github.com/schuschu),
-[@mjb04](https://github.com/mjb04),
-[@mbaddeley](https://github.com/mbaddeley),
-[@c-at-work](https://github.com/c-at-work) and
-[@seanmcilroy29](https://github.com/seanmcilroy29).
+This specification is developed by the OpenSTX RAL working group. Thanks to everyone who contributed to its content.
+
+| GitHub | Full name |
+| :--- | :--- |
+| [@m-rzepka](https://github.com/m-rzepka) | |
+| [@davide-vecchia](https://github.com/davide-vecchia) | |
+| [@schuschu](https://github.com/schuschu) | |
+| [@mjb04](https://github.com/mjb04) | |
+| [@mbaddeley](https://github.com/mbaddeley) | |
+| [@c-at-work](https://github.com/c-at-work) | |
+| [@seanmcilroy29](https://github.com/seanmcilroy29) | |
+
+### Adding your name
+
+Working group contributors are credited by adding their own entry to this table:
+
+1. Click the pencil icon on this README on GitHub to edit it.
+2. Add your full name next to your GitHub username, or add a new row if you are not listed yet.
+3. Click **Commit changes…**, choose **Create a new branch for this commit and start a pull request**, and open the pull request against `main`.
+
+Once your pull request is merged, you are also listed under **Contributors** on the repository page. That list can take a day or so to update.
 
 ## License
 
