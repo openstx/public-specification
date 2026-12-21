@@ -60,7 +60,7 @@ This specification is developed by the OpenSTX RAL working group. Thanks to ever
 | GitHub | Full name |
 | :--- | :--- |
 | [@m-rzepka](https://github.com/m-rzepka) | |
-| [@davide-vecchia](https://github.com/davide-vecchia) | |
+| [@davide-vecchia](https://github.com/davide-vecchia) | Davide Vecchia |
 | [@schuschu](https://github.com/schuschu) | |
 | [@mjb04](https://github.com/mjb04) | |
 | [@mbaddeley](https://github.com/mbaddeley) | |
